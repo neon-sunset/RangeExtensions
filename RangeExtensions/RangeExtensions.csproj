@@ -4,7 +4,7 @@
     <Authors>neon-sunset</Authors>
     <RepositoryUrl>https://github.com/neon-sunset/RangeExtensions</RepositoryUrl>
     <PackageProjectUrl>https://github.com/neon-sunset/RangeExtensions</PackageProjectUrl>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageTags>Range;System.Range;Extensions;LINQ;IEnumerable;foreach;RangeForEach</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <Description>A set of optimized extensions which integrate System.Range with foreach and LINQ.</Description>
@@ -32,6 +32,7 @@
 
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="/" />
+    <None Include="$(MSBuildThisFileDirectory)../LICENSE" Pack="true" PackagePath="" />
   </ItemGroup>
 
 </Project>
